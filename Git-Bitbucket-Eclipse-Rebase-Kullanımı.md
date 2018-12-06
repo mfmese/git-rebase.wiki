@@ -12,7 +12,7 @@
 * çıkan terminal de “git clone http://xyz.git “ yaz ve enter bas
 * Bitbucket şifre soracaktır. Şifreyi girdikten sonra dosyaların ilgili klasöre indirildiğini göreceksiniz.
 # Eclipse
-Eclipse aç
+* Eclipse aç
 * Sağ en üst tarafta git butonu var ona tıkla
 * Git repositories ekranı çıkacak oradan ilgili repository üzerine sağ tıkla
 * Rebase seç
